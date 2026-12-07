@@ -4,10 +4,10 @@ A C++20 thread pool where every submitted task returns a **`std::future`**, lett
 
 ## Features
 
-- `submit(f, args...)` — enqueues a callable and returns `std::future<ReturnType>`
-- `wait_all()` — blocks until every queued and in-flight task has completed
-- `pending()` — snapshot of queued + currently running tasks
-- `thread_count()` — number of worker threads
+- `submit(f, args...)`: enqueues a callable and returns `std::future<ReturnType>`
+- `wait_all()`: blocks until every queued and in-flight task has completed
+- `pending()`: snapshot of queued + currently running tasks
+- `thread_count()`: number of worker threads
 - Clean shutdown: destructor drains the queue and joins all threads
 - Non-copyable by design
 

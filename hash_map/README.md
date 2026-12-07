@@ -4,23 +4,23 @@ A header-only hash map implemented in C++17 using **open addressing with linear 
 
 ## Features
 
-- `insert(key, value)` — inserts or updates; returns `true` if a new key was added
-- `get(key)` — returns `std::optional<V>`; `std::nullopt` if not found
-- `contains(key)` — O(1) membership check
-- `erase(key)` — tombstone deletion; returns `true` on success
-- `operator[](key)` — inserts a default value if absent, returns `V&`
-- `clear()` — resets all slots
+- `insert(key, value)`: inserts or updates; returns `true` if a new key was added
+- `get(key)`: returns `std::optional<V>`; `std::nullopt` if not found
+- `contains(key)`: O(1) membership check
+- `erase(key)`: tombstone deletion; returns `true` on success
+- `operator[](key)`: inserts a default value if absent, returns `V&`
+- `clear()`: resets all slots
 - `size()`, `empty()`, `capacity()`
-- **Range-for** support — iterates over filled slots only
+- **Range-for** support: iterates over filled slots only
 
 ## Design
 
 | Detail | Value |
 |---|---|
 | Collision resolution | Linear probing |
-| Load factor threshold | 0.6 — triggers rehash to 2× capacity |
+| Load factor threshold | 0.6 (triggers rehash to 2× capacity) |
 | Deleted-slot reuse | Tombstone + first-deleted-slot tracking |
-| Probe safety | Capped at `capacity()` probes — no infinite loops |
+| Probe safety | Capped at `capacity()` probes, preventing infinite loops |
 
 ## Usage
 

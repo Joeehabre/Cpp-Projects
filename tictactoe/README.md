@@ -4,10 +4,10 @@ Console Tic-Tac-Toe with an **unbeatable AI** powered by Minimax and alpha-beta 
 
 ## Features
 
-- **Alpha-beta pruning** — eliminates branches that can't affect the result, making the AI near-instant
-- **Depth scoring** — the AI prefers faster wins and slower losses, so it plays naturally
-- Play-again loop — no need to relaunch between games
-- Safe input handling — rejects non-integers, out-of-range positions, and already-taken squares; handles EOF cleanly
+- **Alpha-beta pruning**: eliminates branches that can't affect the result, making the AI near-instant
+- **Depth scoring**: the AI prefers faster wins and slower losses, so it plays naturally
+- Play-again loop: no need to relaunch between games
+- Safe input handling: rejects non-integers, out-of-range positions, and already-taken squares; handles EOF cleanly
 - Position legend shown at game start
 
 ## How to Play

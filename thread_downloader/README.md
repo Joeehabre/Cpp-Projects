@@ -4,7 +4,7 @@ A simulated concurrent file downloader that spawns one thread per file, tracks p
 
 ## Features
 
-- One `std::thread` per download — all run in parallel
+- One `std::thread` per download, all running in parallel
 - Per-download `DownloadResult` struct: id, URL, duration in ms, success flag
 - 10% random failure rate to demonstrate error tracking
 - Proper random delays via `std::mt19937` seeded from `std::random_device` (thread-safe)

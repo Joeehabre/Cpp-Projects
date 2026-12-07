@@ -26,7 +26,7 @@ Each project covers a different systems-programming idea: data structures, multi
 
 ## Quick Start
 
-Each project is self-contained with its own `MakeFile`. Clone the repo, pick a project, and build:
+Each project is self-contained with its own `Makefile`. Clone the repo, pick a project, and build:
 
 ```bash
 git clone https://github.com/Joeehabre/Cpp-Projects.git

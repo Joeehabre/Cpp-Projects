@@ -53,7 +53,10 @@ class HashMap {
     double load_factor() const { return static_cast<double>(sz_) / table_.size(); }
 
 public:
-    explicit HashMap(size_t cap = 16) : table_(cap) {}
+    explicit HashMap(size_t cap = 16) : table_(cap) {
+        if (cap == 0)
+            throw std::invalid_argument("HashMap capacity must be greater than zero");
+    }
 
     // Returns true if a new key was inserted, false if an existing key was updated.
     bool insert(const K& k, const V& v) {
